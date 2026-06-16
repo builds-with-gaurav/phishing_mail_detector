@@ -1,0 +1,11 @@
+email,label
+"Verify your account immediately",phishing
+"Reset your password now",phishing
+"Your account has been suspended",phishing
+"Click here to claim reward",phishing
+"Urgent action required",phishing
+"Meeting tomorrow at 10 AM",legitimate
+"Project review scheduled",legitimate
+"Monthly salary credited",legitimate
+"Team lunch on Friday",legitimate
+"Your order has been delivered",legitimate

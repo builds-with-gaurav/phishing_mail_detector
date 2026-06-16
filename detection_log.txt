@@ -1,0 +1,16 @@
+
+============================================================
+Timestamp      : 2026-06-11 15:39:41
+Subject        : Google Assistant Privacy Litigation Settlement
+From           : Google Assistant Class Action Administrator <help@mg.abdataclassactionmail.com>
+Classification : LEGITIMATE
+Risk Score     : 2/10
+Confidence     : 90%
+Summary        : This email is about a Google Assistant privacy litigation settlement
+Verdict        : Although the email has some suspicious characteristics, such as the domain of the sender not being google.com, it appears to be a legitimate notification about a class action settlement. The email does not ask for sensitive information and provides a website for more information. It is likely that this email is genuine, but users should still exercise caution when interacting with it.
+Action         : Verify the settlement information on the official Google website before taking any action
+  Reason  : The email is from a class action administrator
+  Reason  : The email does not ask for sensitive information
+  Reason  : The email provides a legitimate-looking settlement website
+  RedFlag : The domain of the email sender is not google.com
+  RedFlag : The email contains a long, encoded URL
